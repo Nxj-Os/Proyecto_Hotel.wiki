@@ -1,22 +1,22 @@
 **Wiki Eclipse Suites**
 
-- [[Home|Inicio]]
+- [Inicio](Home)
 
 **Empezar**
-- [[Instalacion-y-configuracion|Instalación y configuración]]
-- [[Arquitectura|Arquitectura]]
+- [Instalación y configuración](Instalacion-y-configuracion)
+- [Arquitectura](Arquitectura)
 
 **Diseño**
-- [[Modelo-de-datos|Modelo de datos]]
-- [[API-REST|API REST]]
+- [Modelo de datos](Modelo-de-datos)
+- [API REST](API-REST)
 
 **Aplicación**
-- [[Frontend|Frontend]]
-- [[Flujo-de-reservas|Flujo de reservas]]
+- [Frontend](Frontend)
+- [Flujo de reservas](Flujo-de-reservas)
 
 **Proyecto**
-- [[CI-y-despliegue|CI y despliegue]]
-- [[Guia-de-desarrollo|Guía de desarrollo]]
+- [CI y despliegue](CI-y-despliegue)
+- [Guía de desarrollo](Guia-de-desarrollo)
 
 ---
 
